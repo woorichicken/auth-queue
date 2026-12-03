@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>인증 큐</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header>
+  <h1>인증 큐 <span id="count">…</span></h1>
+  <p id="meta" class="meta">불러오는 중</p>
+</header>
+<nav class="views"><label class="inc"><input type="checkbox" id="incDone"> 끝난 것 포함</label></nav>
+<div class="tw"><table id="tbl"><thead><tr><th>id</th><th>서비스</th><th>인증</th><th>할 일</th><th>마감</th><th>상태</th><th>레인</th><th>확인</th><th>코멘트</th><th>동작</th></tr></thead><tbody></tbody></table></div>
+<details id="fbBox" open><summary>의견 남기기 <span id="fbCount"></span> <small>(이 화면·판정·알림에 대한 의견 — 위 코멘트와는 별개)</small></summary>
+<div class="fb"><select id="fbTarget"><option value="">전체</option></select><textarea id="fbText" rows="3" maxlength="2000" placeholder="의견 — 여러 개 남겨도 됩니다"></textarea><div class="act"><button id="fbSend" class="focus">남기기</button><span id="fbMsg" class="msg"></span></div><ul id="fbList" class="rows"></ul></div></details>
+<p class="rule">보안문자·CAPTCHA 는 사람이 직접 넣습니다. 「열기」는 그 인증 탭을 앞으로 가져옵니다. 「끝내기」는 바로 끝내고 담당 에이전트에게 알립니다.</p>
+<script src="panel.js"></script>
+</body>
+</html>

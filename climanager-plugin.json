@@ -1,0 +1,18 @@
+{
+  "id": "auth-queue",
+  "name": "인증 큐",
+  "version": "0.1.0",
+  "description": "사람이 해야 하는 인증(보안문자·QR·휴대폰)을 탭 한 장으로 — 지금 할 것 · 다음 · 준비 중. 큐를 읽기만 하고, CAPTCHA·보안문자는 풀지도 넣지도 않는다.",
+  "requires": {
+    "climanager": ">=1.40.0"
+  },
+  "server": "plugin/server.mjs",
+  "panel": {
+    "title": "인증",
+    "entry": "plugin/panel/index.html"
+  },
+  "mentions": {
+    "title": "인증 큐"
+  },
+  "network": []
+}

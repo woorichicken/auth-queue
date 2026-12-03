@@ -1,0 +1,4 @@
+interface:
+  display_name: "사람 인증 큐"
+  short_description: "사람 몫 인증(보안문자·QR·휴대폰)을 큐 하나로 — 레인이 넣고 확인, 감시기가 화면 신호로 판정해 돌려줌"
+  default_prompt: "Use $auth-queue to queue a human authentication step and wait for it to be verified."
