@@ -115,7 +115,7 @@ node ~/.claude/skills/auth-queue/scripts/authq-watch.mjs >> ~/.climanager/auth-q
 
 앱 v1.40.0 부터. 감시기가 엔진이고 플러그인은 그 큐를 탭 한 장으로 보여 준다(CLI 운영자 11-30 승인 · 설계 결정은 `plugin/server.mjs` 머리 주석).
 
-- 설치: Settings › Plugins 전역 스위치 켬 → From a folder… → `~/skills/macbook-cc/auth-queue/plugin` → 경고·파일 목록 확인 → Install. 고치면 그 줄 Restart.
+- 설치: Settings › Plugins 전역 스위치 켬 → GitHub 칸에 `woorichicken/auth-queue`(또는 From a folder… → 이 저장소 폴더 — 매니페스트는 맨 위) → 경고·파일 목록 확인 → Install. 고치면 그 줄 Restart.
 - 서버는 `queue.json` 을 **읽기만** 한다(`queue.now` · `queue.list` · `queue.focus`(열기) · `@` 의 `mentions.search`). 바꾸는 일은 레인의 `authq`. 쓰는 것은 의견(`feedback.add` → `feedback.jsonl` 한 줄 추가)뿐이고, 큐를 바꾸는 동작(`queue.go`·`queue.finish`·`queue.comment`)은 모두 `authq` 명령을 부른다. Aside 잠금을 쥐지 않는다.
 - 「열기」(탭 앞으로)는 **사람이 패널 단추를 눌렀을 때만** — 감시기가 적어 둔 그 탭의 마지막 주소와 제목으로 `plugin/select-tab.applescript`. NICE 처럼 주소가 같은 탭이 여럿이면 🔐 제목으로 좁히고, 끝내 하나로 안 좁혀지면 엉뚱한 탭을 열지 않고 「사이드바에서 「제목」 탭을 찾아 주세요」라고 알린다. 표의 서비스 칸 아래에 그 탭 이름이 보인다. **탭 제목의 🔐 표시는 큐 id 로 시작한다**(`🔐 A18 …`) — 사이드바에서 「A18」 로 찾는다. 끝난 건(완료확인·돌려줌·포기)의 표시는 감시기가 한 번 떼서 다른 건과 헷갈리지 않게 한다. `ready` 때 탭 id 가 없으면 경고한다 — 탭 id 가 없으면 감시도 「열기」도 못 한다(`ready <id> --tab <targetId>`).
 - `network: []` · CAPTCHA·보안문자는 플러그인도 안 푼다 · 폰에는 플러그인이 없어 알림은 그대로 인박스.
